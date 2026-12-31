@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="28" viewBox="0 0 100 28">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect {fill:#192443;stroke:#394c7b}
+      g {stroke:#aebfff}
+      text {fill:#d4deff}
+    }
+  </style>
+  <rect x=".5" y=".5" width="99" height="27" rx="14" fill="#edf1ff" stroke="#d8e0fa"/>
+  <g stroke="#404da5" stroke-width="1.2" fill="none">
+    <circle cx="18" cy="14" r="7"/><ellipse cx="18" cy="14" rx="3" ry="7"/><path d="M11 14h14"/>
+  </g>
+  <text x="59" y="18.8" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" font-size="13" text-anchor="middle" fill="#334294">English</text>
+</svg>

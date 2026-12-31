@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 126" width="780" height="126" role="img" aria-labelledby="title">
+  <title id="title">Kane · Embodied AI Engineer · Full-Stack Robotics</title>
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2=".22">
+      <stop stop-color="#0d172f"/>
+      <stop offset=".38" stop-color="#1e3069"/>
+      <stop offset=".72" stop-color="#33459f"/>
+      <stop offset="1" stop-color="#4b46af"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".37" cy="1.6" r="1.66" gradientTransform="translate(.29 0) scale(.22 1)">
+      <stop stop-color="#479ffb" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#3459dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="780" height="126" rx="16" fill="url(#band)"/>
+  <rect width="780" height="126" rx="16" fill="url(#light)"/>
+  <g fill="#fff" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="30" y="83" font-size="57" font-weight="700" letter-spacing="-2.7">Kane</text>
+    <text x="750" y="72" text-anchor="end" font-size="26" font-weight="500">Embodied AI Engineer<tspan fill="#a8c8ff">&#160;&#160;/&#160;&#160;</tspan>Full-Stack Robotics</text>
+  </g>
+</svg>
