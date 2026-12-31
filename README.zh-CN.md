@@ -25,7 +25,7 @@
 
 <img src="./assets/motion.svg" width="19" align="absmiddle" alt=""> &nbsp;**规划与控制**　　路径规划、避障、运动控制、平面抓取与六自由度（6D）抓取算法。
 
-<img src="./assets/data.svg" width="19" align="absmiddle" alt=""> &nbsp;**具身数据系统**　构建机器人学习的数据基础设施，整合真机交互、第一视角（Ego）与仿真数据。
+<img src="./assets/data.svg" width="19" align="absmiddle" alt=""> &nbsp;**具身数据系统**　统一采集与管理真机、第一视角（Ego）和仿真数据，支撑模型训练、推理与部署。
 
 <img src="./assets/agent.svg" width="19" align="absmiddle" alt=""> &nbsp;**Agent/RUA**　　探索 RUA 交互范式与执行框架，研究技能（Skills）组合复用与递归自我改进（RSI）。
 
