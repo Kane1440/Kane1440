@@ -15,7 +15,7 @@
   <rect width="780" height="126" rx="16" fill="url(#band)"/>
   <rect width="780" height="126" rx="16" fill="url(#light)"/>
   <g fill="#fff" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <text x="30" y="85" font-size="62" font-weight="700" letter-spacing="-2.7">Kane</text>
-    <text x="750" y="74" text-anchor="end" font-size="31" font-weight="500">具身 AI 工程师<tspan fill="#a8c8ff">　/　</tspan>机器人全栈开发</text>
+    <text x="28" y="59" font-size="54" font-weight="700" letter-spacing="-2.2">Kane</text>
+    <text x="31" y="99" fill="#e1eaff" font-size="26" font-weight="400" letter-spacing="0.35">具身 AI 工程师<tspan fill="#a8c8ff">&#160;&#160;/&#160;&#160;</tspan>机器人全栈开发</text>
   </g>
 </svg>
