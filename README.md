@@ -7,7 +7,7 @@
 
 <a href="./README.zh-CN.md"><img align="right" src="./assets/lang-cn.svg" width="88" alt="简体中文"></a>
 
-I started building robots at 14. I hold bachelor’s and master’s degrees in **mechanical engineering** and work on embodied AI in Hangzhou, China.
+I started building robots at 14 and have loved the field ever since. I earned both my bachelor’s and master’s degrees in **mechanical engineering** and now work on embodied AI in Hangzhou, China.
 
 ## <img src="./assets/projects.svg" width="39" alt=""> Selected Projects
 

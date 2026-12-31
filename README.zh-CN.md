@@ -7,7 +7,7 @@
 
 <a href="https://github.com/Kane1440"><img align="right" src="./assets/lang-en.svg" width="88" alt="English"></a>
 
-**机械工程本硕**，从 14 岁起就开始做机器人。目前在杭州做具身智能。
+我从 14 岁开始做机器人，一直都很喜欢这个行业。本科和硕士读的都是**机械工程**，现在在杭州做具身智能。
 
 ## <img src="./assets/projects.svg" width="39" alt=""> 代表作品
 
