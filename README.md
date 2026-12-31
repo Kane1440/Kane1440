@@ -25,7 +25,7 @@ Designed two arms, one with low-cost servos and one with joint motors. Developed
 
 <img src="./assets/motion.svg" width="19" align="absmiddle" alt=""> &nbsp;**Planning & control** — Path planning, obstacle avoidance, motion control, planar & 6-DoF grasping.
 
-<img src="./assets/data.svg" width="19" align="absmiddle" alt=""> &nbsp;**Embodied AI data systems** — I build pipelines that collect and manage real-world robot data, egocentric recordings, and simulation data for model training, inference, and deployment.
+<img src="./assets/data.svg" width="19" align="absmiddle" alt=""> &nbsp;**Embodied AI data systems** — I unified real-world robot data, egocentric recordings, and simulation data in an end-to-end pipeline spanning data collection, model training, deployment, and inference.
 
 <img src="./assets/agent.svg" width="19" align="absmiddle" alt=""> &nbsp;**Agent/RUA** — I explore interaction paradigms and execution frameworks for robot-use agents, focusing on skill composition, reuse, and recursive self-improvement (RSI).
 
